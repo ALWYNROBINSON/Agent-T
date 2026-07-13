@@ -1,0 +1,11 @@
+{
+    "voice_enabled": true,
+    "voice_name": "",
+    "speech_rate": 170,
+    "volume": 1.0,
+    "wake_words": [
+        "hey agent",
+        "agent",
+        "agent t"
+    ]
+}
